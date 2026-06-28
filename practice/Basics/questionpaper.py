@@ -1,0 +1,7 @@
+t1= (3.2 , 5 , 'examination', 1+2j , 4.6)
+t2 = (5,'vityarthi',8.5)
+print("t1[0:3] = ",t1[0:3])
+print(t2[1:])
+print(t1*2)
+print(t1+t2)
+print(t1[1:4])
